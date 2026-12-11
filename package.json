@@ -39,7 +39,7 @@
   },
   "overrides": {
     "postcss": "^8.5.32",
-    "@typescript-eslint/eslint-plugin": "^8.72.1",
-    "@typescript-eslint/parser": "^8.72.1"
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0"
   }
 }
